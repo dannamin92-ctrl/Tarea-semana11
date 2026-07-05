@@ -1,0 +1,5 @@
+El login permite identificar a un usuario antes de darle acceso a ciertas funciones de la aplicación.
+Al ingresar con usuario y contraseña, la aplicación valida que la persona sea quien dice ser y le otorga permisos según su rol.
+Algunas rutas deben estar protegidas porque pueden contener información privada, acciones administrativas o datos internos que no deberían estar disponibles para cualquier persona.
+No se debe exponer públicamente información sensible como contraseñas, documentos de identidad, teléfonos, direcciones, tokens, claves de API ni datos privados de la comunidad.
+La protección de rutas ayuda a mantener la seguridad y la confianza de los usuarios en la plataforma.
